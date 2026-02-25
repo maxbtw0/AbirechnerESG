@@ -1,0 +1,688 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Abirechner</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="page">
+      <div class="topframe">
+        <h1 style="text-align: center">ABIRECHNER</h1>
+        <p style="text-align: center; font-size: 120%" class="weicherText">
+          bis Abijahrgang 2027
+        </p>
+      </div>
+
+      <div class="layout">
+        <div class="main-grid-container">
+          <div class="grid-column">
+            <div class="kachel quali">
+              <table>
+                <tr>
+                  <td colspan="7" align="left">
+                    <h2>Qualifikationsphase</h2>
+                  </td>
+                </tr>
+                <tr class="weicherText">
+                  <td width="50">Kurstyp</td>
+                  <td width="75">1. HJ</td>
+                  <td width="75">2. HJ</td>
+                  <td width="75">3. HJ</td>
+                  <td width="75">4. HJ</td>
+                  <td width="50">Wertung</td>
+                  <td width="50">Gesamt</td>
+                </tr>
+                <tr>
+                  <td class="lkText">1. Leistungskurs</td>
+                  <td>
+                    <input
+                      type="number"
+                      class="lk1"
+                      value=""
+                      min="0"
+                      max="15"
+                    />
+                  </td>
+                  <td>
+                    <input
+                      type="number"
+                      class="lk1"
+                      value=""
+                      min="0"
+                      max="15"
+                    />
+                  </td>
+                  <td>
+                    <input
+                      type="number"
+                      class="lk1"
+                      value=""
+                      min="0"
+                      max="15"
+                    />
+                  </td>
+                  <td>
+                    <input
+                      type="number"
+                      class="lk1"
+                      value=""
+                      min="0"
+                      max="15"
+                    />
+                  </td>
+                  <td>2</td>
+                  <td class="rechts-fett"><span id="lk1Gesamt">0</span></td>
+                </tr>
+                <tr>
+                  <td class="lkText">2. Leistungskurs</td>
+                  <td>
+                    <input
+                      type="number"
+                      class="lk2"
+                      value=""
+                      min="0"
+                      max="15"
+                    />
+                  </td>
+                  <td>
+                    <input
+                      type="number"
+                      class="lk2"
+                      value=""
+                      min="0"
+                      max="15"
+                    />
+                  </td>
+                  <td>
+                    <input
+                      type="number"
+                      class="lk2"
+                      value=""
+                      min="0"
+                      max="15"
+                    />
+                  </td>
+                  <td>
+                    <input
+                      type="number"
+                      class="lk2"
+                      value=""
+                      min="0"
+                      max="15"
+                    />
+                  </td>
+                  <td>2</td>
+                  <td class="rechts-fett"><span id="lk2Gesamt">0</span></td>
+                </tr>
+
+                <tr>
+                  <td colspan="6"></td>
+                  <td><div id="gkanzahl">0/46</div></td>
+                </tr>
+
+                <tr>
+                  <td class="gkText">1. Grundkurs</td>
+                  <td>
+                    <input
+                      type="number"
+                      class="gk1"
+                      value=""
+                      min="0"
+                      max="15"
+                    />
+                  </td>
+                  <td>
+                    <input
+                      type="number"
+                      class="gk1"
+                      value=""
+                      min="0"
+                      max="15"
+                    />
+                  </td>
+                  <td>
+                    <input
+                      type="number"
+                      class="gk1"
+                      value=""
+                      min="0"
+                      max="15"
+                    />
+                  </td>
+                  <td>
+                    <input
+                      type="number"
+                      class="gk1"
+                      value=""
+                      min="0"
+                      max="15"
+                    />
+                  </td>
+                  <td>1</td>
+                  <td class="rechts-fett"><span id="gk1Gesamt">0</span></td>
+                </tr>
+                <tr>
+                  <td class="gkText">2. Grundkurs</td>
+                  <td>
+                    <input
+                      type="number"
+                      class="gk2"
+                      value=""
+                      min="0"
+                      max="15"
+                    />
+                  </td>
+                  <td>
+                    <input
+                      type="number"
+                      class="gk2"
+                      value=""
+                      min="0"
+                      max="15"
+                    />
+                  </td>
+                  <td>
+                    <input
+                      type="number"
+                      class="gk2"
+                      value=""
+                      min="0"
+                      max="15"
+                    />
+                  </td>
+                  <td>
+                    <input
+                      type="number"
+                      class="gk2"
+                      value=""
+                      min="0"
+                      max="15"
+                    />
+                  </td>
+                  <td>1</td>
+                  <td class="rechts-fett"><span id="gk2Gesamt">0</span></td>
+                </tr>
+                <tr>
+                  <td class="gkText">3. Grundkurs</td>
+                  <td>
+                    <input
+                      type="number"
+                      class="gk3"
+                      value=""
+                      min="0"
+                      max="15"
+                    />
+                  </td>
+                  <td>
+                    <input
+                      type="number"
+                      class="gk3"
+                      value=""
+                      min="0"
+                      max="15"
+                    />
+                  </td>
+                  <td>
+                    <input
+                      type="number"
+                      class="gk3"
+                      value=""
+                      min="0"
+                      max="15"
+                    />
+                  </td>
+                  <td>
+                    <input
+                      type="number"
+                      class="gk3"
+                      value=""
+                      min="0"
+                      max="15"
+                    />
+                  </td>
+                  <td>1</td>
+                  <td class="rechts-fett"><span id="gk3Gesamt">0</span></td>
+                </tr>
+                <tr>
+                  <td class="gkText">4. Grundkurs</td>
+                  <td>
+                    <input
+                      type="number"
+                      class="gk4"
+                      value=""
+                      min="0"
+                      max="15"
+                    />
+                  </td>
+                  <td>
+                    <input
+                      type="number"
+                      class="gk4"
+                      value=""
+                      min="0"
+                      max="15"
+                    />
+                  </td>
+                  <td>
+                    <input
+                      type="number"
+                      class="gk4"
+                      value=""
+                      min="0"
+                      max="15"
+                    />
+                  </td>
+                  <td>
+                    <input
+                      type="number"
+                      class="gk4"
+                      value=""
+                      min="0"
+                      max="15"
+                    />
+                  </td>
+                  <td>1</td>
+                  <td class="rechts-fett"><span id="gk4Gesamt">0</span></td>
+                </tr>
+                <tr>
+                  <td class="gkText">5. Grundkurs</td>
+                  <td>
+                    <input
+                      type="number"
+                      class="gk5"
+                      value=""
+                      min="0"
+                      max="15"
+                    />
+                  </td>
+                  <td>
+                    <input
+                      type="number"
+                      class="gk5"
+                      value=""
+                      min="0"
+                      max="15"
+                    />
+                  </td>
+                  <td>
+                    <input
+                      type="number"
+                      class="gk5"
+                      value=""
+                      min="0"
+                      max="15"
+                    />
+                  </td>
+                  <td>
+                    <input
+                      type="number"
+                      class="gk5"
+                      value=""
+                      min="0"
+                      max="15"
+                    />
+                  </td>
+                  <td>1</td>
+                  <td class="rechts-fett"><span id="gk5Gesamt">0</span></td>
+                </tr>
+                <tr>
+                  <td class="gkText">6. Grundkurs</td>
+                  <td>
+                    <input
+                      type="number"
+                      class="gk6"
+                      value=""
+                      min="0"
+                      max="15"
+                    />
+                  </td>
+                  <td>
+                    <input
+                      type="number"
+                      class="gk6"
+                      value=""
+                      min="0"
+                      max="15"
+                    />
+                  </td>
+                  <td>
+                    <input
+                      type="number"
+                      class="gk6"
+                      value=""
+                      min="0"
+                      max="15"
+                    />
+                  </td>
+                  <td>
+                    <input
+                      type="number"
+                      class="gk6"
+                      value=""
+                      min="0"
+                      max="15"
+                    />
+                  </td>
+                  <td>1</td>
+                  <td class="rechts-fett"><span id="gk6Gesamt">0</span></td>
+                </tr>
+                <tr>
+                  <td class="gkText">7. Grundkurs</td>
+                  <td>
+                    <input
+                      type="number"
+                      class="gk7"
+                      value=""
+                      min="0"
+                      max="15"
+                    />
+                  </td>
+                  <td>
+                    <input
+                      type="number"
+                      class="gk7"
+                      value=""
+                      min="0"
+                      max="15"
+                    />
+                  </td>
+                  <td>
+                    <input
+                      type="number"
+                      class="gk7"
+                      value=""
+                      min="0"
+                      max="15"
+                    />
+                  </td>
+                  <td>
+                    <input
+                      type="number"
+                      class="gk7"
+                      value=""
+                      min="0"
+                      max="15"
+                    />
+                  </td>
+                  <td>1</td>
+                  <td class="rechts-fett"><span id="gk7Gesamt">0</span></td>
+                </tr>
+                <tr>
+                  <td class="gkText">8. Grundkurs</td>
+                  <td>
+                    <input
+                      type="number"
+                      class="gk8"
+                      value=""
+                      min="0"
+                      max="15"
+                    />
+                  </td>
+                  <td>
+                    <input
+                      type="number"
+                      class="gk8"
+                      value=""
+                      min="0"
+                      max="15"
+                    />
+                  </td>
+                  <td>
+                    <input
+                      type="number"
+                      class="gk8"
+                      value=""
+                      min="0"
+                      max="15"
+                    />
+                  </td>
+                  <td>
+                    <input
+                      type="number"
+                      class="gk8"
+                      value=""
+                      min="0"
+                      max="15"
+                    />
+                  </td>
+                  <td>1</td>
+                  <td class="rechts-fett"><span id="gk8Gesamt">0</span></td>
+                </tr>
+                <tr>
+                  <td class="gkText">9. Grundkurs</td>
+                  <td>
+                    <input
+                      type="number"
+                      class="gk9"
+                      value=""
+                      min="0"
+                      max="15"
+                    />
+                  </td>
+                  <td>
+                    <input
+                      type="number"
+                      class="gk9"
+                      value=""
+                      min="0"
+                      max="15"
+                    />
+                  </td>
+                  <td>
+                    <input
+                      type="number"
+                      class="gk9"
+                      value=""
+                      min="0"
+                      max="15"
+                    />
+                  </td>
+                  <td>
+                    <input
+                      type="number"
+                      class="gk9"
+                      value=""
+                      min="0"
+                      max="15"
+                    />
+                  </td>
+                  <td>1</td>
+                  <td class="rechts-fett"><span id="gk9Gesamt">0</span></td>
+                </tr>
+                <tr>
+                  <td><br /></td>
+                </tr>
+                <tr class="weicherText">
+                  <td colspan="3"></td>
+                  <td colspan="3" style="text-align: right">
+                    Gesamt nach Qualifikationsphase:
+                  </td>
+                  <td id="QualiEndeRaw">0</td>
+                </tr>
+                <tr>
+                  <td colspan="3"></td>
+                  <td colspan="3" class="rechts-fett">
+                    Gesamt nach Faktor 40/46:
+                  </td>
+                  <td id="QualiEndeFinal">0</td>
+                </tr>
+              </table>
+            </div>
+            <div class="kachel">
+              <table>
+                <tr>
+                  <td colspan="7"><h2>Abiturprüfungen</h2></td>
+                </tr>
+
+                <tr class="weicherText">
+                  <td>Prüfung</td>
+                  <td colspan="2">Prüfung</td>
+                  <td colspan="2">Nachprüfung</td>
+                  <td>Wertung</td>
+                  <td>Gesamt</td>
+                </tr>
+                <tr>
+                  <td>1. schriftl. Prüfung</td>
+                  <td colspan="2">
+                    <input
+                      type="number"
+                      id="abip1"
+                      value=""
+                      min="0"
+                      max="15"
+                    />
+                  </td>
+                  <td colspan="2">
+                    <input type="number" id="abim1" value="" min="0" max="15" />
+                  </td>
+                  <td class="wichtungabip">5</td>
+                  <td class="rechts-fett"><span id="Abip1">0</span></td>
+                </tr>
+                <tr>
+                  <td>2. schriftl. Prüfung</td>
+                  <td colspan="2">
+                    <input
+                      type="number"
+                      id="abip2"
+                      value=""
+                      min="0"
+                      max="15"
+                    />
+                  </td>
+                  <td colspan="2">
+                    <input type="number" id="abim2" value="" min="0" max="15" />
+                  </td>
+                  <td class="wichtungabip">5</td>
+                  <td class="rechts-fett"><span id="Abip2">0</span></td>
+                </tr>
+                <tr>
+                  <td>3. schriftl. Prüfung</td>
+                  <td colspan="2">
+                    <input
+                      type="number"
+                      id="abip3"
+                      value=""
+                      min="0"
+                      max="15"
+                    />
+                  </td>
+                  <td colspan="2">
+                    <input type="number" id="abim3" value="" min="0" max="15" />
+                  </td>
+                  <td class="wichtungabip">5</td>
+                  <td class="rechts-fett"><span id="Abip3">0</span></td>
+                </tr>
+                <tr>
+                  <td>mdl. Prüfung</td>
+                  <td colspan="2">
+                    <input
+                      type="number"
+                      id="abip4"
+                      value=""
+                      min="0"
+                      max="15"
+                    />
+                  </td>
+                  <td colspan="2">
+                    <input type="number" id="abim4" value="" min="0" max="15" />
+                  </td>
+                  <td class="wichtungabip">5</td>
+                  <td class="rechts-fett"><span id="Abip4">0</span></td>
+                </tr>
+                <tr class="weicherText">
+                  <td colspan="7">
+                    Besondere Lernleistung (ändert Wichtung automatisch)
+                  </td>
+                </tr>
+                <tr>
+                  <td>BLL</td>
+                  <td colspan="2">
+                    <input type="number" id="bll" value="" min="0" max="15" />
+                  </td>
+                  <td colspan="2"></td>
+                  <td class="wichtungabip">5</td>
+                  <td class="rechts-fett"><span id="Abip5">0</span></td>
+                </tr>
+                <tr>
+                  <td><br /></td>
+                </tr>
+                <tr>
+                  <td colspan="4"></td>
+                  <td class="rechts-fett" colspan="2">Gesamt Abiprüfung:</td>
+                  <td id="AbiGes">0</td>
+                </tr>
+              </table>
+            </div>
+            <div class="credits kachel">
+              <a
+                class="credits-logo"
+                href="https://elsterschloss-gymnasium.de/"
+              >
+                <img
+                  class="logo"
+                  alt="Logo"
+                  data-light="logowhite.png"
+                  data-dark="logodark.png"
+                />
+              </a>
+              <div class="credits-info">
+                <div class="credits-title">Credits</div>
+                <div class="credits-text">
+                  Website entwickelt für das ESG (Elsterschloss-Gymnasium).
+                </div>
+                <div class="credits-name">Max Berger</div>
+                <a
+                  class="credits-link"
+                  href="https://github.com/maxbtw0/AbirechnerESG"
+                >
+                  GitHub: AbirechnerESG
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="grid-column">
+            <div class="kachel Ergebnis">
+              <table>
+                <tr>
+                  <td colspan="2"><h2>Dein Ergebnis</h2></td>
+                </tr>
+                <tr>
+                  <td width="75" style="text-align: right">Gesamtpunktzahl:</td>
+                  <td
+                    width="75"
+                    style="text-align: left"
+                    id="Endpunktzahl"
+                  ></td>
+                </tr>
+                <tr>
+                  <td colspan="2" id="Notenschnitt"></td>
+                </tr>
+              </table>
+            </div>
+
+            <div class="kachel notenTabelle">
+              <h2 style="text-align: left">Punktetabelle</h2>
+              <p style="text-align: left" class="weicherText">
+                bis Abijahrgang 2027
+              </p>
+
+              <table id="notentabelle">
+                <tr class="weicherText">
+                  <td>max</td>
+                  <td>-</td>
+                  <td>min</td>
+                  <td>Durchschnitt</td>
+                </tr>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <button type="button" class="button" onclick="reset()">Zurücksetzen</button>
+    <script src="script.js"></script>
+  </body>
+</html>
